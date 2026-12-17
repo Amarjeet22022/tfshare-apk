@@ -2,7 +2,7 @@
 
 **TFShare** is a lightweight Android utility that turns your phone into both a **wireless local file server** and a **mobile internet HTTP proxy hotspot** over Wi-Fi Direct—no cables, external routers, or companion apps required on receiving devices.
 
-[⬇️ **Download Latest APK (v3.0)**](https://github.com/Amarjeet22022/Tf-share/releases/latest)
+[⬇️ **Download Latest APK **](https://github.com/Amarjeet22022/Tf-share/releases/latest)
 
 ---
 
