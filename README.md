@@ -8,7 +8,7 @@
 
 ## Key Features
 
-- **Offline Browser-Based Web Drive (`http://192.168.49.1:8082`):** Share your phone's storage over local Wi-Fi. Any connected Android, Windows, iOS, or Linux device can open Chrome or any browser to browse, download, upload, rename, or delete files without installing an app.
+- **Offline Browser-Based Web Drive (`http://192.168.49.1:8081`):** Share your phone's storage over local Wi-Fi. Any connected Android, Windows, iOS, or Linux device can open Chrome or any browser to browse, download, upload, rename, or delete files without installing an app.
 - **One-Tap Read-Only Mode:** Protect your storage when sharing with guests—keep **Read-only mode** ON so others can only view and download files, or turn it OFF to allow full uploads, renaming, and deletion.
 - **Share Mobile Data via Local HTTP Proxy (`192.168.49.1:8080`):** Broadcast a Wi-Fi Direct hotspot with a built-in HTTP proxy to share your cellular internet connection reliably across nearby devices.
 - **Dual-Band Wi-Fi Direct Support (`2.4 GHz` & `5 GHz`):** Switch between `5 GHz` for maximum file transfer speed and `2.4 GHz` for wider compatibility with older phones and laptops.
